@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+I know:
+- Python
+- Html / Css
+- javascript
+- C
+
 <!--
 **silverargyriou/silverargyriou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
