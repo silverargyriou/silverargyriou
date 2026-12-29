@@ -11,20 +11,20 @@ I'm a developer who enjoys building useful things, exploring systems, and turnin
 ## 🚀 What I work with
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,c,js,html,css,arduino,git,github,vscode,linux&theme=dark" alt="Languages and tools" />
+  <img src="https://skillicons.dev/icons?i=py,c,js,html,css,arduino,git,github,vscode,windows&theme=dark" alt="Languages and tools" />
 </p>
 
 - **Languages:** Python, C, JavaScript, HTML, CSS
 - **Hardware:** Arduino
-- **Environment:** Linux, VS Code, Git, GitHub
+- **Environment:** Windows, VS Code, Git, GitHub
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=silverargyriou&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)](https://github.com/anuraghazra/github-readme-stats)
+[![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=silverargyriou&theme=github_dark)](https://github.com/silverargyriou)
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=silverargyriou&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=silverargyriou&theme=github_dark)](https://github.com/silverargyriou)
 
 </div>
 
